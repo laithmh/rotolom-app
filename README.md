@@ -55,4 +55,4 @@ Each release also includes the source of the FFmpeg it ships.
 
 This repository holds the releases and the user documentation only; there is no source code here.
 
-Made by Laith muhammed · laithmhwork@gmail.com
+Made by Laith MH · laithmhwork@gmail.com
