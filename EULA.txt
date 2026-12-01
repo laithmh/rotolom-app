@@ -1,0 +1,35 @@
+rotoLOM End User Licence Agreement
+
+rotoLOM is made by Laith muhammed (the "author"). Contact: laithmhwork@gmail.com
+By installing or using rotoLOM you agree to these terms.
+
+1. Use. You may install and use rotoLOM free of charge, for personal and commercial work. The images,
+   mattes and videos you make with rotoLOM are yours.
+
+2. Restrictions. rotoLOM is not open source. You may not sell, rent or redistribute rotoLOM or parts of
+   it, and you may not modify, decompile or reverse engineer it, except where the law or section 3 allows
+   it. Share the official download link instead of the files.
+
+3. Third-party components. rotoLOM includes and downloads third-party software, such as SAM 2.1 by Meta
+   (Apache License 2.0), PyTorch, FFmpeg (LGPL 3.0) and NVIDIA CUDA libraries. They are licensed under
+   their own terms, listed in THIRD_PARTY_NOTICES.txt; nothing in this agreement limits your rights under
+   those licences. In particular, you may modify or replace the FFmpeg libraries in the engine\ffmpeg
+   folder with your own build, and reverse engineer rotoLOM as far as needed to debug such changes. The
+   FFmpeg source is attached to each rotoLOM release and available on request (see
+   engine\ffmpeg\SOURCE.txt).
+
+4. Privacy. rotoLOM sends no usage data and no footage anywhere; your work stays on your computer. The
+   first start downloads the AI engine and models from their official sources (the Python Package Index,
+   PyTorch and Meta). An error report is only shared if you copy and send it yourself.
+
+5. No warranty. rotoLOM is provided "as is", without warranty of any kind. Check the results before you
+   deliver work made with it.
+
+6. Liability. To the extent permitted by law, the author is not liable for any damage or loss arising
+   from the use of rotoLOM, including lost work or lost profits.
+
+7. Termination. This licence ends automatically if you break these terms. You must then uninstall
+   rotoLOM and delete your copies.
+
+8. Changes. Future versions may come with different terms, including paid editions. These terms apply
+   to the version you installed.

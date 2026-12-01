@@ -1,0 +1,62 @@
+name: Bug report
+description: Something went wrong in rotoLOM.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. The quickest fix comes from the **error report**: in rotoLOM, press
+        **Copy error report** in the red message and paste it below. It holds the message, your GPU and the
+        last lines of rotoLOM's log, no files from your PC.
+
+  - type: textarea
+    id: report
+    attributes:
+      label: Error report
+      description: Paste what "Copy error report" copied. No red message? Leave this empty.
+      render: text
+
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected, and what happened instead.
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: rotoLOM version
+      description: In the app, ⓘ (top right) shows it.
+      placeholder: "0.9.1"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where
+      options:
+        - First start (setup / download)
+        - Selecting or tracking the object
+        - Rendering or exporting
+        - DaVinci Resolve (Send to / Bring back)
+        - Install or uninstall
+        - Something else
+    validations:
+      required: true
+
+  - type: input
+    id: gpu
+    attributes:
+      label: Graphics card and Resolve version
+      placeholder: "RTX 3070 Laptop 8 GB, DaVinci Resolve 20 Free"
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Log file (optional)
+      description: |
+        For a crash or a failed setup: the newest file in %LOCALAPPDATA%\rotoLOM\logs (ⓘ → Log files).
+        Attach it by dragging it here.
