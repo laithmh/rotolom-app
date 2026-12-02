@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>rotoLOM: AI rotoscoping for DaVinci Resolve</title>
+<meta name="description" content="Click a person or object and rotoLOM follows it through the shot: a clean, colour-correct cut-out for DaVinci Resolve Free. No green screen. Free public beta for Windows and NVIDIA.">
+<link rel="canonical" href="https://laithmh.github.io/rotolom-app/">
+<link rel="alternate" hreflang="en" href="https://laithmh.github.io/rotolom-app/">
+<link rel="alternate" hreflang="ar" href="https://laithmh.github.io/rotolom-app/ar/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:title" content="rotoLOM: one click, clean cut-out">
+<meta property="og:description" content="AI rotoscoping for DaVinci Resolve Free. Free public beta for Windows and NVIDIA.">
+<meta property="og:image" content="https://laithmh.github.io/rotolom-app/media/og.jpg">
+<meta property="og:url" content="https://laithmh.github.io/rotolom-app/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="fonts/Inter-SemiBold.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="mark" viewBox="0 0 85 59"><path fill="currentColor" transform="translate(-99.406473 -15.683051)" d="M159.22,66.884C161.454,64.885 165.277,62.114 168.156,56.668C172.447,48.553 173.457,32.549 159.678,21.743C155.324,18.328 151.651,17.114 150.885,16.911C150.305,16.757 147.661,16.291 147.785,16.096C148.395,15.136 163.92,15.056 174.479,24.99C175.853,26.283 178.597,29.403 179.091,30.204C184.631,39.19 184.204,44.214 183.971,49.901C183.813,53.776 181.153,61.472 175.437,66.731C167.75,73.803 158.085,73.181 152.519,73.15Z"/><path fill="currentColor" transform="translate(-95.271807 -32.402946)" d="M147.186,86.493C154.845,86.392 165.779,74.656 164.238,75.706C163.049,76.499 153.248,89.736 151.74,89.856C151.471,89.877 151.197,89.888 150.918,89.888L137.435,89.888C135.591,89.888 134.19,89.397 133.233,88.417C132.603,87.786 131.809,86.409 130.852,84.284L123.953,69.015C124.816,68.852 126.813,68.187 129.941,67.019C132.976,65.899 134.879,65.128 135.649,64.708C140.296,62.303 142.619,59.291 142.619,55.673C142.619,51.517 139.677,49.439 133.793,49.439L98.072,49.439L103.535,40.614L138.801,40.614C151.479,40.614 157.818,44.653 157.818,52.731C157.818,59.571 151.222,65.548 138.031,70.661C138.031,70.661 137.427,80.406 142.546,85.525C143.805,86.784 147.186,86.493 147.186,86.493ZM120.662,54.892L107.879,90.823L95.272,90.823L107.949,54.892L120.662,54.892Z"/></symbol>
+  <symbol id="down" viewBox="0 0 24 24"><path d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 19.5h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="spk" viewBox="0 0 24 24"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z" fill="currentColor"/><path d="M15.5 9a4 4 0 010 6M18 6.5a7.5 7.5 0 010 11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+</svg>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#"><svg aria-hidden="true"><use href="#mark"/></svg><span>rotoLOM</span></a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#how">How it works</a><a href="#resolve">Resolve</a><a href="#needs">Requirements</a><a href="#faq">FAQ</a>
+    </nav>
+    <a class="lang" href="ar/" hreflang="ar" lang="ar">العربية</a>
+    <a class="btn btn-ink" href="https://github.com/laithmh/rotolom-app/releases/latest"><svg aria-hidden="true"><use href="#down"/></svg><span>Download</span></a>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-head">
+        <div>
+          <h1>One click.<br>Clean cut-out.</h1>
+        </div>
+        <div class="hero-cta">
+          <p>AI rotoscoping for DaVinci Resolve Free. Click on a person or object, and rotoLOM follows it through the shot and gives you a clean, colour-correct cut-out. No green screen.</p>
+          <div class="row">
+            <a class="btn btn-ink" href="https://github.com/laithmh/rotolom-app/releases/latest"><svg aria-hidden="true"><use href="#down"/></svg>Download for Windows</a>
+            <a class="btn btn-soft" href="#how">How it works</a>
+          </div>
+          <p class="meta">Free public beta · Windows · NVIDIA 6 GB+ <span id="ver" data-label="· version {v}" hidden></span></p>
+        </div>
+      </div>
+      <div class="card film">
+        <video id="film" data-auto autoplay muted loop playsinline preload="metadata" poster="media/film-poster.jpg" aria-label="rotoLOM in 30 seconds: click, track, edges and DaVinci Resolve">
+          <source src="media/film.mp4" type="video/mp4">
+        </video>
+        <button class="sound" id="sound" type="button" data-on="Sound on" data-off="Sound off" aria-pressed="false"><svg aria-hidden="true"><use href="#spk"/></svg><span>Sound on</span></button>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="how">
+    <div class="wrap">
+      <div class="head">
+        <h2>How it works</h2>
+        <p>Recorded in rotoLOM on a real clip: what you see in each step is the app working.</p>
+      </div>
+      <div class="steps">
+        <article class="card step">
+          <div class="clip"><video data-auto autoplay muted loop playsinline preload="metadata" src="media/click.mp4" aria-label="Clicking on the person: a green tint covers him"></video></div>
+          <h3><span class="dot" aria-hidden="true"></span>Click what you want</h3>
+          <p>Click on the person or object. A green tint shows the selection. Left click adds, right click removes.</p>
+        </article>
+        <article class="card step">
+          <div class="clip"><video data-auto autoplay muted loop playsinline preload="metadata" src="media/track.mp4" aria-label="The live preview of the cut-out while it tracks the shot"></video></div>
+          <h3>It follows the whole shot</h3>
+          <p>rotoLOM tracks it forwards and backwards from your click. If it slips on a frame, click again there: that frame becomes a new key frame.</p>
+        </article>
+        <article class="card step">
+          <div class="clip" style="background: var(--paper); display: grid; place-items: center;">
+            <ul class="outputs">
+              <li><b>Cut-out</b><span>ProRes 4444 with transparency, for the track above your clip</span></li>
+              <li><b>Matte</b><span>Black-and-white ProRes, for the Color page or Fusion</span></li>
+              <li><b>EXR</b><span>Premultiplied linear frames, for compositing</span></li>
+            </ul>
+          </div>
+          <h3>Export what you need</h3>
+          <p>Pick one or more files and press Render. Check every frame in the result, fix what you need, and render again: only what changed is tracked again.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="edges">
+    <div class="wrap split">
+      <div class="text">
+        <h2>Real edges. Hair included.</h2>
+        <p>This is the cut-out rotoLOM made, playing over a background you choose. Soft edges keep their falloff and their true colour, so hair and motion blur sit naturally on a new background.</p>
+        <p>After the render you can shrink, grow or soften the edge and export again, without tracking again.</p>
+        <div class="chips" id="chips" role="group" aria-label="Background">
+          <button class="chip" type="button" data-bg="check" aria-pressed="true"><i style="background: repeating-conic-gradient(#c9cdd8 0 25%, #fff 0 50%) 0 0/7px 7px"></i>Checkerboard</button>
+          <button class="chip" type="button" data-bg="paper" aria-pressed="false"><i style="background:#eceef4"></i>Light</button>
+          <button class="chip" type="button" data-bg="ink" aria-pressed="false"><i style="background:#2c303d"></i>Dark</button>
+          <button class="chip" type="button" data-bg="green" aria-pressed="false"><i style="background:#2fa866"></i>Green</button>
+        </div>
+      </div>
+      <div class="media">
+        <div class="card edges">
+          <div class="stage" id="stage" data-bg="check">
+            <video data-auto autoplay muted loop playsinline preload="metadata" src="media/edges.webm" data-fallback="media/edges.mp4" aria-label="The real cut-out of a man talking, on a background you can change"></video>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="resolve">
+    <div class="wrap split flip">
+      <div class="text">
+        <h2>Works with DaVinci Resolve Free.</h2>
+        <ol class="list">
+          <li><span>Put the playhead over your clip and run <span class="menu">Workspace → Scripts → Send to rotoLOM</span>. rotoLOM opens with just the part used on your timeline.</span></li>
+          <li><span>Click and render, as above.</span></li>
+          <li><span>Back in Resolve, run <span class="menu">Workspace → Scripts → Bring back from rotoLOM</span>. The cut-out lands on a new track above your clip, on the same frame.</span></li>
+        </ol>
+        <p class="note">Your own clips and tracks are not touched. Needs Resolve 18 or newer; tick <b>Add to DaVinci Resolve</b> when you install.</p>
+      </div>
+      <div class="media">
+        <div class="card wide"><video data-auto autoplay muted loop playsinline preload="metadata" src="media/resolve.mp4" aria-label="DaVinci Resolve: Send to rotoLOM, then the cut-out comes back as a new track"></video></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="needs">
+    <div class="wrap">
+      <div class="head">
+        <h2>What you need</h2>
+        <p>rotoLOM runs on your own graphics card. Nothing is uploaded.</p>
+      </div>
+      <div class="cols">
+        <div class="card box">
+          <h3>Your PC</h3>
+          <ul class="ticks">
+            <li>Windows 10 or 11 (64-bit)</li>
+            <li>An NVIDIA graphics card with at least 6 GB of video memory, driver 570 or newer</li>
+            <li>About 10 GB of free disk space</li>
+            <li>An internet connection for the first start (about 4 GB, once)</li>
+            <li>DaVinci Resolve 18 or newer, if you want to send clips from Resolve (optional)</li>
+          </ul>
+        </div>
+        <div class="card box">
+          <h3>Install</h3>
+          <ol class="list">
+            <li><span>Download <b class="ltr">rotoLOM-Setup-&lt;version&gt;.exe</b> and run it. No admin rights are needed.</span></li>
+            <li><span>If Windows says <b>“Windows protected your PC”</b>, click <b>More info → Run anyway</b>. The installer isn’t code-signed yet.</span></li>
+            <li><span>Start rotoLOM. The first start downloads the AI engine and models. If the connection drops, press <b>Retry</b>: it continues where it stopped.</span></li>
+          </ol>
+          <a class="btn btn-ink" href="https://github.com/laithmh/rotolom-app/releases/latest" style="justify-self:start"><svg aria-hidden="true"><use href="#down"/></svg>Download for Windows</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band dark" id="privacy">
+    <div class="wrap split">
+      <div class="text">
+        <h2>Your footage stays on your PC.</h2>
+        <p>rotoLOM sends no usage data and no footage anywhere. The first start downloads the engine and models from their official sources: the Python Package Index, PyTorch and Meta. An error report is only shared if you copy and send it yourself.</p>
+      </div>
+      <svg class="lock" viewBox="0 0 360 260" aria-hidden="true">
+        <rect x="20" y="20" width="320" height="190" rx="18" fill="#343949"/>
+        <rect x="36" y="36" width="288" height="158" rx="10" fill="#1f222c"/>
+        <path d="M150 230h60l8 18h-76z" fill="#343949"/>
+        <use href="#mark" x="125" y="76" width="110" height="76" style="color:#f0f1f7"/>
+        <circle cx="300" cy="62" r="6" fill="#2fa866"/>
+      </svg>
+    </div>
+  </section>
+
+  <section class="band" id="faq">
+    <div class="wrap">
+      <div class="head"><h2>Questions</h2></div>
+      <div class="faq">
+        <details><summary>Is rotoLOM free?</summary><p>Yes, for personal and client work. It is a public beta (0.9.x). rotoLOM is free but not open source: see the <a href="https://github.com/laithmh/rotolom-app/blob/main/EULA.txt">EULA</a>.</p></details>
+        <details><summary>Windows says “Windows protected your PC”.</summary><p>The installer isn’t code-signed yet. Click More info → Run anyway. Only download rotoLOM from its official GitHub page.</p></details>
+        <details><summary>Does it work on AMD, Intel graphics or a Mac?</summary><p>Not yet. rotoLOM needs Windows 10 or 11 and an NVIDIA graphics card with at least 6 GB of video memory.</p></details>
+        <details><summary>Why does the first start download so much?</summary><p>It downloads the AI engine and the SAM 2.1 models, about 4 GB, once. If the connection drops, press Retry and it continues where it stopped.</p></details>
+        <details><summary>Which footage works best?</summary><p>The original camera file. rotoLOM reads MOV, MP4, MXF and MKV and detects Rec.709, sRGB and HDR (HLG) colour. For log footage, pick the right colour by hand.</p></details>
+        <details><summary>Something went wrong. What now?</summary><p>Press Copy error report in the red message, then <a href="https://github.com/laithmh/rotolom-app/issues/new/choose">open a bug report</a> and paste it. The <a href="https://github.com/laithmh/rotolom-app/blob/main/USER_GUIDE.md">user guide</a> covers the common messages.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap end">
+      <svg class="mark" aria-hidden="true"><use href="#mark"/></svg>
+      <h2>Try rotoLOM, free.</h2>
+      <a class="btn btn-ink" href="https://github.com/laithmh/rotolom-app/releases/latest"><svg aria-hidden="true"><use href="#down"/></svg>Download for Windows</a>
+      <p class="meta">Free public beta · Windows · NVIDIA 6 GB+</p>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <span>rotoLOM by Laith MH · <span class="ltr">laithmhwork@gmail.com</span></span>
+    <nav aria-label="Links">
+      <a href="https://github.com/laithmh/rotolom-app/blob/main/USER_GUIDE.md">User guide</a>
+      <a href="https://github.com/laithmh/rotolom-app/issues/new/choose">Report a bug</a>
+      <a href="https://github.com/laithmh/rotolom-app/blob/main/EULA.txt">EULA</a>
+      <a href="https://github.com/laithmh/rotolom-app">GitHub</a>
+      <a href="mailto:laithmhwork@gmail.com">Email</a>
+    </nav>
+    <span>Uses SAM 2.1 by Meta (Apache 2.0) and FFmpeg (LGPL 3.0).</span>
+  </div>
+</footer>
+<script src="assets/site.js"></script>
+</body>
+</html>
