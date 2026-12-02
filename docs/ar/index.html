@@ -32,7 +32,7 @@
       <a href="#how">كيف يعمل</a><a href="#resolve">Resolve</a><a href="#needs">المتطلبات</a><a href="#faq">أسئلة شائعة</a>
     </nav>
     <a class="lang" href="../" hreflang="en" lang="en">English</a>
-    <a class="btn btn-ink" href="https://github.com/laithmh/rotolom-app/releases/latest"><svg aria-hidden="true"><use href="#down"/></svg><span>تنزيل</span></a>
+    <a class="btn btn-ink" href="https://github.com/laithmh/rotolom-app/releases/latest" data-dl><svg aria-hidden="true"><use href="#down"/></svg><span>تنزيل</span></a>
   </div>
 </header>
 
@@ -46,7 +46,7 @@
         <div class="hero-cta">
           <p>روتوسكوب بالذكاء الاصطناعي لبرنامج DaVinci Resolve المجاني. انقر على شخص أو غرض، وسيتتبّعه rotoLOM عبر اللقطة كلها ويعطيك قصًّا نظيفًا بألوان صحيحة. من دون شاشة خضراء.</p>
           <div class="row">
-            <a class="btn btn-ink" href="https://github.com/laithmh/rotolom-app/releases/latest"><svg aria-hidden="true"><use href="#down"/></svg>تنزيل لنظام Windows</a>
+            <a class="btn btn-ink" href="https://github.com/laithmh/rotolom-app/releases/latest" data-dl><svg aria-hidden="true"><use href="#down"/></svg>تنزيل لنظام Windows</a>
             <a class="btn btn-soft" href="#how">كيف يعمل</a>
           </div>
           <p class="meta">نسخة تجريبية عامة مجانية · لنظام Windows · لبطاقات NVIDIA بذاكرة 6 GB أو أكثر <span id="ver" data-label="· الإصدار {v}" hidden></span></p>
@@ -157,7 +157,7 @@
             <li><span>إذا ظهرت رسالة <b class="ltr">“Windows protected your PC”</b>، انقر <b class="ltr">More info → Run anyway</b>. المثبّت غير موقّع رقميًا بعد.</span></li>
             <li><span>شغّل rotoLOM. يُنزّل التشغيل الأول محرّك الذكاء الاصطناعي والنماذج. إذا انقطع الاتصال، اضغط <b class="ltr">Retry</b>: يكمل من حيث توقف.</span></li>
           </ol>
-          <a class="btn btn-ink" href="https://github.com/laithmh/rotolom-app/releases/latest" style="justify-self:start"><svg aria-hidden="true"><use href="#down"/></svg>تنزيل لنظام Windows</a>
+          <a class="btn btn-ink" href="https://github.com/laithmh/rotolom-app/releases/latest" data-dl style="justify-self:start"><svg aria-hidden="true"><use href="#down"/></svg>تنزيل لنظام Windows</a>
         </div>
       </div>
     </div>
@@ -197,11 +197,25 @@
     <div class="wrap end">
       <svg class="mark" aria-hidden="true"><use href="#mark"/></svg>
       <h2>جرّب rotoLOM مجانًا.</h2>
-      <a class="btn btn-ink" href="https://github.com/laithmh/rotolom-app/releases/latest"><svg aria-hidden="true"><use href="#down"/></svg>تنزيل لنظام Windows</a>
+      <a class="btn btn-ink" href="https://github.com/laithmh/rotolom-app/releases/latest" data-dl><svg aria-hidden="true"><use href="#down"/></svg>تنزيل لنظام Windows</a>
       <p class="meta">نسخة تجريبية عامة مجانية · لنظام Windows · لبطاقات NVIDIA بذاكرة 6 GB أو أكثر</p>
     </div>
   </section>
 </main>
+
+<dialog class="dl" id="dl" aria-labelledby="dl-title">
+  <form method="dialog" class="dl-in">
+    <h2 id="dl-title">بدأ التنزيل</h2>
+    <p class="muted" id="dl-file" data-label="{name} · {size} MB"></p>
+    <ol class="list">
+      <li><span>افتح <b class="ltr" id="dl-name">rotoLOM-Setup.exe</b> من مجلد التنزيلات.</span></li>
+      <li><span>إذا ظهرت رسالة <b class="ltr">“Windows protected your PC”</b>، انقر <b class="ltr">More info → Run anyway</b>. المثبّت غير موقّع رقميًا بعد.</span></li>
+      <li><span>شغّل rotoLOM. ينزّل التشغيل الأول محرّك الذكاء الاصطناعي والنماذج (نحو 4 GB، مرة واحدة).</span></li>
+    </ol>
+    <p class="note">لم يبدأ التنزيل؟ <a id="dl-alt" href="https://github.com/laithmh/rotolom-app/releases/latest">نزّله من صفحة الإصدارات</a>.</p>
+    <button class="btn btn-ink" value="close" autofocus>حسنًا</button>
+  </form>
+</dialog>
 
 <footer class="foot">
   <div class="wrap">
