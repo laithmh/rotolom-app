@@ -141,6 +141,13 @@ p { margin: 0; }
 .faq details[open] summary::after { content: "\2212"; }
 .faq details p { padding: 0 24px 22px; color: var(--muted); }
 
+/* after a download starts */
+.dl { border: 0; padding: 0; border-radius: var(--r); background: var(--paper); color: var(--ink); box-shadow: 0 30px 80px rgba(41, 45, 58, 0.35); width: min(520px, calc(100% - 32px)); }
+.dl::backdrop { background: rgba(41, 45, 58, 0.45); }
+.dl-in { padding: clamp(24px, 4vw, 36px); display: grid; gap: 18px; }
+.dl h2 { font-size: 28px; }
+.dl .btn { justify-self: start; }
+
 /* end */
 .end { text-align: center; display: grid; justify-items: center; gap: 22px; }
 .end svg.mark { width: 120px; height: 83px; }
