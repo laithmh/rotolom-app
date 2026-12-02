@@ -1,4 +1,11 @@
-# rotoLOM
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/logo-dark-theme.svg">
+    <img src="assets/logo-light-theme.svg" alt="rotoLOM logo" width="120">
+  </picture>
+</p>
+
+<h1 align="center">rotoLOM</h1>
 
 AI rotoscoping for **DaVinci Resolve (Free)**. Click on a person or object, and rotoLOM follows it through
 the shot and gives you a clean, colour-correct cut-out, with no green screen. Built for real-world
