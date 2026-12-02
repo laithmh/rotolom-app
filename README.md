@@ -7,14 +7,41 @@
 
 <h1 align="center">rotoLOM</h1>
 
-AI rotoscoping for **DaVinci Resolve (Free)**. Click on a person or object, and rotoLOM follows it through
-the shot and gives you a clean, colour-correct cut-out, with no green screen. Built for real-world
-footage with busy backgrounds.
+<p align="center"><b>One click. Clean cut-out.</b><br>
+AI rotoscoping for <b>DaVinci Resolve (Free)</b>, with no green screen.</p>
 
-**[Download the latest version](../../releases/latest)** · [User guide](USER_GUIDE.md) ·
-[Report a bug](../../issues/new/choose)
+<p align="center">
+  <a href="../../releases/latest"><b>Download the latest version</b></a> ·
+  <a href="https://laithmh.github.io/rotolom-app/">Website</a> ·
+  <a href="USER_GUIDE.md">User guide</a> ·
+  <a href="../../issues/new/choose">Report a bug</a> ·
+  <a href="README.ar.md">العربية</a>
+</p>
 
-rotoLOM is free to use, for personal and client work. It is a public beta (0.9.x).
+<p align="center">
+  <img src="assets/rotolom-demo.gif" alt="Clicking on a person in rotoLOM, the cut-out tracked through the shot, and the result on a new background" width="720">
+</p>
+
+Click on a person or object, and rotoLOM follows it through the shot and gives you a clean, colour-correct
+cut-out. Built for real-world footage with busy backgrounds. rotoLOM is free to use, for personal and client
+work. It is a public beta (0.9.x).
+
+## How it works
+
+1. **Click** on what you want to cut out. Left click adds, right click removes; a green tint shows the selection.
+2. **Render.** rotoLOM tracks it forwards and backwards from your click. If it slips on a frame, click again
+   there: that frame becomes a new key frame, and only what changed is tracked again.
+3. **Check and export.** Look at every frame of the result, adjust the edge, and take the files into Resolve.
+
+## Works with DaVinci Resolve Free
+
+1. Put the playhead over your clip and run **Workspace → Scripts → Send to rotoLOM**. rotoLOM opens with just
+   the part used on your timeline.
+2. Click and render.
+3. Run **Workspace → Scripts → Bring back from rotoLOM**. The cut-out lands on a new track above your clip, on
+   the same frame. Your own clips and tracks are not touched.
+
+Tick **Add to DaVinci Resolve** when you install. Needs Resolve 18 or newer.
 
 ## What you need
 
@@ -32,8 +59,7 @@ rotoLOM is free to use, for personal and client work. It is a public beta (0.9.x
 3. Start rotoLOM. The first start downloads the AI engine and models (about 4 GB). If the connection
    drops, press **Retry**: it continues where it stopped.
 
-Then follow the [user guide](USER_GUIDE.md): click, render, check, and bring the cut-out back into Resolve
-with **Workspace → Scripts → Bring back from rotoLOM**.
+Then follow the [user guide](USER_GUIDE.md).
 
 ## What you get
 
@@ -60,6 +86,7 @@ rotoLOM is free but not open source: see the [EULA](EULA.txt). It uses SAM 2.1 b
 FFmpeg (LGPL 3.0) and other open-source software, listed in `THIRD_PARTY_NOTICES.txt` in each release.
 Each release also includes the source of the FFmpeg it ships.
 
-This repository holds the releases and the user documentation only; there is no source code here.
+This repository holds the releases, the user documentation and the website (`docs/`); there is no source
+code of the app here. The website's fonts are Inter and Cairo (SIL Open Font License, `docs/fonts/`).
 
 Made by Laith MH · laithmhwork@gmail.com

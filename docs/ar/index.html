@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>rotoLOM: روتوسكوب بالذكاء الاصطناعي لـ DaVinci Resolve</title>
+<meta name="description" content="انقر على شخص أو غرض وسيتتبّعه rotoLOM عبر اللقطة: قصّ نظيف بألوان صحيحة لبرنامج DaVinci Resolve المجاني، من دون شاشة خضراء. نسخة تجريبية عامة مجانية لنظام Windows وبطاقات NVIDIA.">
+<link rel="canonical" href="https://laithmh.github.io/rotolom-app/ar/">
+<link rel="alternate" hreflang="en" href="https://laithmh.github.io/rotolom-app/">
+<link rel="alternate" hreflang="ar" href="https://laithmh.github.io/rotolom-app/ar/">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:title" content="rotoLOM: نقرة واحدة، قصّ نظيف">
+<meta property="og:description" content="روتوسكوب بالذكاء الاصطناعي لبرنامج DaVinci Resolve المجاني. نسخة تجريبية عامة مجانية لنظام Windows وبطاقات NVIDIA.">
+<meta property="og:image" content="https://laithmh.github.io/rotolom-app/media/og.jpg">
+<meta property="og:url" content="https://laithmh.github.io/rotolom-app/ar/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="../fonts/cairo-arabic-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="mark" viewBox="0 0 85 59"><path fill="currentColor" transform="translate(-99.406473 -15.683051)" d="M159.22,66.884C161.454,64.885 165.277,62.114 168.156,56.668C172.447,48.553 173.457,32.549 159.678,21.743C155.324,18.328 151.651,17.114 150.885,16.911C150.305,16.757 147.661,16.291 147.785,16.096C148.395,15.136 163.92,15.056 174.479,24.99C175.853,26.283 178.597,29.403 179.091,30.204C184.631,39.19 184.204,44.214 183.971,49.901C183.813,53.776 181.153,61.472 175.437,66.731C167.75,73.803 158.085,73.181 152.519,73.15Z"/><path fill="currentColor" transform="translate(-95.271807 -32.402946)" d="M147.186,86.493C154.845,86.392 165.779,74.656 164.238,75.706C163.049,76.499 153.248,89.736 151.74,89.856C151.471,89.877 151.197,89.888 150.918,89.888L137.435,89.888C135.591,89.888 134.19,89.397 133.233,88.417C132.603,87.786 131.809,86.409 130.852,84.284L123.953,69.015C124.816,68.852 126.813,68.187 129.941,67.019C132.976,65.899 134.879,65.128 135.649,64.708C140.296,62.303 142.619,59.291 142.619,55.673C142.619,51.517 139.677,49.439 133.793,49.439L98.072,49.439L103.535,40.614L138.801,40.614C151.479,40.614 157.818,44.653 157.818,52.731C157.818,59.571 151.222,65.548 138.031,70.661C138.031,70.661 137.427,80.406 142.546,85.525C143.805,86.784 147.186,86.493 147.186,86.493ZM120.662,54.892L107.879,90.823L95.272,90.823L107.949,54.892L120.662,54.892Z"/></symbol>
+  <symbol id="down" viewBox="0 0 24 24"><path d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 19.5h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="spk" viewBox="0 0 24 24"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z" fill="currentColor"/><path d="M15.5 9a4 4 0 010 6M18 6.5a7.5 7.5 0 010 11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+</svg>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#"><svg aria-hidden="true"><use href="#mark"/></svg><span>rotoLOM</span></a>
+    <nav class="nav" aria-label="الأقسام">
+      <a href="#how">كيف يعمل</a><a href="#resolve">Resolve</a><a href="#needs">المتطلبات</a><a href="#faq">أسئلة شائعة</a>
+    </nav>
+    <a class="lang" href="../" hreflang="en" lang="en">English</a>
+    <a class="btn btn-ink" href="https://github.com/laithmh/rotolom-app/releases/latest"><svg aria-hidden="true"><use href="#down"/></svg><span>تنزيل</span></a>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-head">
+        <div>
+          <h1>نقرة واحدة.<br>قصّ نظيف.</h1>
+        </div>
+        <div class="hero-cta">
+          <p>روتوسكوب بالذكاء الاصطناعي لبرنامج DaVinci Resolve المجاني. انقر على شخص أو غرض، وسيتتبّعه rotoLOM عبر اللقطة كلها ويعطيك قصًّا نظيفًا بألوان صحيحة. من دون شاشة خضراء.</p>
+          <div class="row">
+            <a class="btn btn-ink" href="https://github.com/laithmh/rotolom-app/releases/latest"><svg aria-hidden="true"><use href="#down"/></svg>تنزيل لنظام Windows</a>
+            <a class="btn btn-soft" href="#how">كيف يعمل</a>
+          </div>
+          <p class="meta">نسخة تجريبية عامة مجانية · لنظام Windows · لبطاقات NVIDIA بذاكرة 6 GB أو أكثر <span id="ver" data-label="· الإصدار {v}" hidden></span></p>
+        </div>
+      </div>
+      <div class="card film">
+        <video id="film" data-auto autoplay muted loop playsinline preload="metadata" poster="../media/film-poster.jpg" aria-label="rotoLOM في 30 ثانية: النقر والتتبّع والحواف وDaVinci Resolve">
+          <source src="../media/film.mp4" type="video/mp4">
+        </video>
+        <button class="sound" id="sound" type="button" data-on="تشغيل الصوت" data-off="كتم الصوت" aria-pressed="false"><svg aria-hidden="true"><use href="#spk"/></svg><span>تشغيل الصوت</span></button>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="how">
+    <div class="wrap">
+      <div class="head">
+        <h2>كيف يعمل</h2>
+        <p>مسجّل داخل rotoLOM على لقطة حقيقية: ما تراه في كل خطوة هو البرنامج وهو يعمل.</p>
+      </div>
+      <div class="steps">
+        <article class="card step">
+          <div class="clip"><video data-auto autoplay muted loop playsinline preload="metadata" src="../media/click.mp4" aria-label="النقر على الشخص: يغطيه لون أخضر"></video></div>
+          <h3><span class="dot" aria-hidden="true"></span>انقر على ما تريده</h3>
+          <p>انقر على الشخص أو الغرض. يظهر التحديد بلون أخضر. النقر الأيسر يضيف، والنقر الأيمن يزيل.</p>
+        </article>
+        <article class="card step">
+          <div class="clip"><video data-auto autoplay muted loop playsinline preload="metadata" src="../media/track.mp4" aria-label="معاينة مباشرة للقصّ أثناء تتبّع اللقطة"></video></div>
+          <h3>يتتبّعه في اللقطة كلها</h3>
+          <p>يتتبّعه rotoLOM إلى الأمام وإلى الخلف من نقرتك. إذا انزلق التحديد في إطار ما، انقر عليه مجددًا: يصبح ذلك الإطار إطارًا مفتاحيًا جديدًا.</p>
+        </article>
+        <article class="card step">
+          <div class="clip" style="background: var(--paper); display: grid; place-items: center;">
+            <ul class="outputs">
+              <li><b>القصّ الشفاف</b><span>ProRes 4444 مع الشفافية، للمسار فوق مقطعك</span></li>
+              <li><b>القناع</b><span>ProRes بالأبيض والأسود، لصفحة Color أو Fusion</span></li>
+              <li><b>EXR</b><span>إطارات خطية مضروبة مسبقًا بالشفافية، للتركيب</span></li>
+            </ul>
+          </div>
+          <h3>صدّر ما تحتاجه</h3>
+          <p>اختر ملفًا أو أكثر واضغط Render. راجع كل إطار في النتيجة، وأصلح ما تحتاجه، ثم أعد العرض: لا يُعاد تتبّع إلا ما تغيّر.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="edges">
+    <div class="wrap split">
+      <div class="text">
+        <h2>حواف حقيقية. حتى الشعر.</h2>
+        <p>هذا هو القصّ الذي صنعه rotoLOM فعلًا، يعمل فوق خلفية تختارها أنت. تحتفظ الحواف الناعمة بتدرّجها ولونها الحقيقي، فيبدو الشعر وضبابية الحركة طبيعيين على أي خلفية جديدة.</p>
+        <p>بعد العرض يمكنك تقليص الحافة أو توسيعها أو تنعيمها ثم التصدير من جديد، من دون إعادة التتبّع.</p>
+        <div class="chips" id="chips" role="group" aria-label="الخلفية">
+          <button class="chip" type="button" data-bg="check" aria-pressed="true"><i style="background: repeating-conic-gradient(#c9cdd8 0 25%, #fff 0 50%) 0 0/7px 7px"></i>مربعات</button>
+          <button class="chip" type="button" data-bg="paper" aria-pressed="false"><i style="background:#eceef4"></i>فاتحة</button>
+          <button class="chip" type="button" data-bg="ink" aria-pressed="false"><i style="background:#2c303d"></i>داكنة</button>
+          <button class="chip" type="button" data-bg="green" aria-pressed="false"><i style="background:#2fa866"></i>خضراء</button>
+        </div>
+      </div>
+      <div class="media">
+        <div class="card edges">
+          <div class="stage" id="stage" data-bg="check">
+            <video data-auto autoplay muted loop playsinline preload="metadata" src="../media/edges.webm" data-fallback="../media/edges.mp4" aria-label="القصّ الحقيقي لرجل يتحدث، فوق خلفية يمكنك تغييرها"></video>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="resolve">
+    <div class="wrap split flip">
+      <div class="text">
+        <h2>يعمل مع DaVinci Resolve المجاني.</h2>
+        <ol class="list">
+          <li><span>ضع رأس التشغيل فوق مقطعك وشغّل <span class="menu ltr">Workspace → Scripts → Send to rotoLOM</span>. يفتح rotoLOM الجزء المستخدم في خطّك الزمني فقط.</span></li>
+          <li><span>انقر واعرض، كما في الأعلى.</span></li>
+          <li><span>عُد إلى Resolve وشغّل <span class="menu ltr">Workspace → Scripts → Bring back from rotoLOM</span>. يوضع القصّ على مسار جديد فوق مقطعك، على الإطار نفسه.</span></li>
+        </ol>
+        <p class="note">لا تُمسّ مقاطعك ومساراتك. يتطلب Resolve 18 أو أحدث؛ فعّل خيار <b class="ltr">Add to DaVinci Resolve</b> أثناء التثبيت.</p>
+      </div>
+      <div class="media">
+        <div class="card wide"><video data-auto autoplay muted loop playsinline preload="metadata" src="../media/resolve.mp4" aria-label="DaVinci Resolve: إرسال المقطع إلى rotoLOM، ثم عودة القصّ على مسار جديد"></video></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="needs">
+    <div class="wrap">
+      <div class="head">
+        <h2>ما تحتاجه</h2>
+        <p>يعمل rotoLOM على بطاقة الرسوميات في جهازك. لا يُرفع أي شيء.</p>
+      </div>
+      <div class="cols">
+        <div class="card box">
+          <h3>جهازك</h3>
+          <ul class="ticks">
+            <li>Windows 10 أو 11 (64 بت)</li>
+            <li>بطاقة رسوميات NVIDIA بذاكرة فيديو 6 GB على الأقل، وتعريف بإصدار 570 أو أحدث</li>
+            <li>نحو 10 GB من المساحة الفارغة</li>
+            <li>اتصال بالإنترنت عند التشغيل الأول (نحو 4 GB، مرة واحدة)</li>
+            <li>DaVinci Resolve 18 أو أحدث، إن أردت إرسال المقاطع من Resolve (اختياري)</li>
+          </ul>
+        </div>
+        <div class="card box">
+          <h3>التثبيت</h3>
+          <ol class="list">
+            <li><span>نزّل <b class="ltr">rotoLOM-Setup-&lt;version&gt;.exe</b> وشغّله. لا يحتاج صلاحيات المسؤول.</span></li>
+            <li><span>إذا ظهرت رسالة <b class="ltr">“Windows protected your PC”</b>، انقر <b class="ltr">More info → Run anyway</b>. المثبّت غير موقّع رقميًا بعد.</span></li>
+            <li><span>شغّل rotoLOM. يُنزّل التشغيل الأول محرّك الذكاء الاصطناعي والنماذج. إذا انقطع الاتصال، اضغط <b class="ltr">Retry</b>: يكمل من حيث توقف.</span></li>
+          </ol>
+          <a class="btn btn-ink" href="https://github.com/laithmh/rotolom-app/releases/latest" style="justify-self:start"><svg aria-hidden="true"><use href="#down"/></svg>تنزيل لنظام Windows</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band dark" id="privacy">
+    <div class="wrap split">
+      <div class="text">
+        <h2>لقطاتك تبقى على جهازك.</h2>
+        <p>لا يرسل rotoLOM أي بيانات استخدام ولا أي لقطات إلى أي مكان. ينزّل التشغيل الأول المحرّك والنماذج من مصادرها الرسمية: <span class="ltr">Python Package Index</span> و<span class="ltr">PyTorch</span> و<span class="ltr">Meta</span>. ولا يُشارك تقرير الخطأ إلا إذا نسخته وأرسلته بنفسك.</p>
+      </div>
+      <svg class="lock" viewBox="0 0 360 260" aria-hidden="true">
+        <rect x="20" y="20" width="320" height="190" rx="18" fill="#343949"/>
+        <rect x="36" y="36" width="288" height="158" rx="10" fill="#1f222c"/>
+        <path d="M150 230h60l8 18h-76z" fill="#343949"/>
+        <use href="#mark" x="125" y="76" width="110" height="76" style="color:#f0f1f7"/>
+        <circle cx="300" cy="62" r="6" fill="#2fa866"/>
+      </svg>
+    </div>
+  </section>
+
+  <section class="band" id="faq">
+    <div class="wrap">
+      <div class="head"><h2>أسئلة شائعة</h2></div>
+      <div class="faq">
+        <details><summary>هل rotoLOM مجاني؟</summary><p>نعم، للاستخدام الشخصي ولأعمال العملاء. إنه نسخة تجريبية عامة (0.9.x). rotoLOM مجاني لكنه ليس مفتوح المصدر: راجع <a href="https://github.com/laithmh/rotolom-app/blob/main/EULA.txt">اتفاقية الترخيص (EULA)</a>.</p></details>
+        <details><summary>تظهر رسالة <span class="ltr">“Windows protected your PC”</span></summary><p>المثبّت غير موقّع رقميًا بعد. انقر <span class="ltr">More info</span> ثم <span class="ltr">Run anyway</span>. نزّل rotoLOM من صفحته الرسمية على GitHub فقط.</p></details>
+        <details><summary>هل يعمل على بطاقات AMD أو Intel أو على Mac؟</summary><p>ليس بعد. يحتاج rotoLOM إلى Windows 10 أو 11 وبطاقة رسوميات NVIDIA بذاكرة فيديو 6 GB على الأقل.</p></details>
+        <details><summary>لماذا يُنزّل التشغيل الأول كل هذا الحجم؟</summary><p>يُنزّل محرّك الذكاء الاصطناعي ونماذج SAM 2.1، نحو 4 GB، مرة واحدة. إذا انقطع الاتصال، اضغط <span class="ltr">Retry</span> ويكمل من حيث توقف.</p></details>
+        <details><summary>ما اللقطات الأفضل؟</summary><p>ملف الكاميرا الأصلي. يقرأ rotoLOM صيغ MOV وMP4 وMXF وMKV، ويتعرّف على ألوان Rec.709 وsRGB وHDR (HLG). للقطات log، اختر اللون الصحيح يدويًا.</p></details>
+        <details><summary>حدث خطأ. ماذا أفعل؟</summary><p>اضغط <span class="ltr">Copy error report</span> في الرسالة الحمراء، ثم <a href="https://github.com/laithmh/rotolom-app/issues/new/choose">افتح بلاغ خطأ</a> والصق التقرير. يشرح <a href="https://github.com/laithmh/rotolom-app/blob/main/USER_GUIDE.md">دليل المستخدم</a> (بالإنجليزية) الرسائل الشائعة.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap end">
+      <svg class="mark" aria-hidden="true"><use href="#mark"/></svg>
+      <h2>جرّب rotoLOM مجانًا.</h2>
+      <a class="btn btn-ink" href="https://github.com/laithmh/rotolom-app/releases/latest"><svg aria-hidden="true"><use href="#down"/></svg>تنزيل لنظام Windows</a>
+      <p class="meta">نسخة تجريبية عامة مجانية · لنظام Windows · لبطاقات NVIDIA بذاكرة 6 GB أو أكثر</p>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <span>rotoLOM من Laith MH · <span class="ltr">laithmhwork@gmail.com</span></span>
+    <nav aria-label="روابط">
+      <a href="https://github.com/laithmh/rotolom-app/blob/main/USER_GUIDE.md">دليل المستخدم</a>
+      <a href="https://github.com/laithmh/rotolom-app/issues/new/choose">الإبلاغ عن خطأ</a>
+      <a href="https://github.com/laithmh/rotolom-app/blob/main/EULA.txt">EULA</a>
+      <a href="https://github.com/laithmh/rotolom-app">GitHub</a>
+      <a href="mailto:laithmhwork@gmail.com">البريد</a>
+    </nav>
+    <span>يستخدم SAM 2.1 من Meta (Apache 2.0) وFFmpeg (LGPL 3.0).</span>
+  </div>
+</footer>
+<script src="../assets/site.js"></script>
+</body>
+</html>
